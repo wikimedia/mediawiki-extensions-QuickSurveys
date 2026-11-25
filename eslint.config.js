@@ -15,7 +15,12 @@ const rootDirs = {
 module.exports = defineConfig( [
 	globalIgnores( [
 		'coverage/',
-		'vendor/'
+		'vendor/',
+
+		// Language files written automatically by TranslateWiki
+		'**/i18n/**/*.json',
+		'!**/i18n/**/en.json',
+		'!**/i18n/**/qqq.json'
 	] ),
 
 	// jest.config.js, etc.
