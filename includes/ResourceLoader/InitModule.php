@@ -18,11 +18,7 @@ use MediaWiki\ResourceLoader as RL;
 class InitModule extends RL\FileModule {
 
 	/** @inheritDoc */
-	public function __construct(
-		array $options = [],
-		?string $localBasePath = null,
-		?string $remoteBasePath = null
-	) {
+	public function __construct( array $options = [] ) {
 		if ( $this->hasEnabledSurveys() ) {
 			$options = array_merge( $options, [
 				'packageFiles' => [
@@ -30,7 +26,7 @@ class InitModule extends RL\FileModule {
 				],
 			] );
 		}
-		parent::__construct( $options, $localBasePath, $remoteBasePath );
+		parent::__construct( $options );
 	}
 
 	/** @inheritDoc */
