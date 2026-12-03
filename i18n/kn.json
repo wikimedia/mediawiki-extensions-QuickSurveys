@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Srf123"
+		]
+	},
+	"ext-quicksurveys-example-internal-survey-answer-positive": "ಹೌದು",
+	"ext-quicksurveys-example-internal-survey-answer-negative": "ಇಲ್ಲ",
+	"ext-quicksurveys-survey-positive": "ಹೌದು",
+	"ext-quicksurveys-survey-negative": "ಇಲ್ಲ"
+}
