@@ -4,5 +4,10 @@
 			"Artsiom91"
 		]
 	},
+	"prefs-quicksurveyext": "Пашырэнне QuickSurvey",
+	"ext-quicksurveys-pref-displayquicksurveys-label": "Паказваць Хуткія апытанні",
+	"ext-quicksurveys-pref-displayquicksurveys-help": "Опцыя будзе паказваць [https://www.mediawiki.org/wiki/Extension:QuickSurveys кароткія неабавязковыя апытанні] ад Фонду Вікімедыя, якія не звязваюцца з вашым акаўнтам.",
+	"ext-quicksurveys-pref-displayquicksurveys-option-enabled": "Паказваць усе апытанні",
+	"ext-quicksurveys-pref-displayquicksurveys-option-disabled": "Схоўваць усе апытанні",
 	"ext-quicksurveys-external-survey-no-button": "Не, дзякуй"
 }
