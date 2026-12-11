@@ -1,8 +1,34 @@
 {
 	"@metadata": {
 		"authors": [
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
+	"prefs-quicksurveyext": "Estension QuickSurvey",
+	"ext-quicksurveys-pref-displayquicksurveys-label": "Mostra i cuestionari de QuickSurveys",
+	"ext-quicksurveys-pref-displayquicksurveys-help": "Sta funsion ła mostrarà [https://www.mediawiki.org/wiki/Extension:QuickSurveys cuestionari curti e facoltativi] de ła Wikimedia Foundation, che no i xe cołegà a’l to conto.",
+	"ext-quicksurveys-pref-displayquicksurveys-option-enabled": "Mostra tuti i cuestionari",
+	"ext-quicksurveys-pref-displayquicksurveys-option-disabled": "Scondi tuti i cuestionari",
+	"quicksurveys-desc": "Mostra i cuestionari configurà",
+	"ext-quicksurveys-example-internal-survey-question": "El testo el gavarìa da èsar pì grando?",
+	"ext-quicksurveys-example-internal-survey-description": "Sta cua ła xe ła descrision de’l cuestionario interno de exenpio",
+	"ext-quicksurveys-example-internal-survey-answer-positive": "Sì",
+	"ext-quicksurveys-example-internal-survey-answer-neutral": "No so",
+	"ext-quicksurveys-example-internal-survey-answer-negative": "No",
+	"ext-quicksurveys-example-internal-survey-freeform-text-label": "Altro",
+	"ext-quicksurveys-example-external-survey-question": "Ne serve el to juto par mełjorar {{SITENAME}}.",
+	"ext-quicksurveys-example-external-survey-description": "Rispondendo a sto cuestionario te ne jutarè a capir come render {{SITENAME}} mejo e pì ùtiłe par ti. Grasie!",
+	"ext-quicksurveys-example-external-survey-privacy-policy": "Cuestionario fornìo da ExampleSurveyProvider. Varda ła [//example.org/privacy-policy informativa su ła privacy]",
+	"ext-quicksurveys-survey-privacy-policy-default-text": "Tute łe risposte łe xe anòneme. Varda ła [//example.org/privacy-policy informativa su ła privacy].",
+	"ext-quicksurveys-survey-change-preferences-disclaimer": "Par no védar pì i cuestionari de QuickSurveys, [[Special:Preferences#mw-prefsection-personal-quicksurveyext|canbia łe toe preferense]].",
+	"ext-quicksurveys-survey-confirm-msg": "Grasie par el to parer! Lo doparemo par mełjorar ancora {{SITENAME}}!",
+	"ext-quicksurveys-survey-positive": "Sì",
+	"ext-quicksurveys-survey-negative": "No",
+	"ext-quicksurveys-survey-neutral": "No so",
+	"ext-quicksurveys-internal-freeform-survey-submit-button": "Invia",
+	"ext-quicksurveys-internal-freeform-survey-back-button": "Indrìo",
+	"ext-quicksurveys-internal-freeform-survey-no-answer-alert": "Sełesiona na risposta o scrivi ła toa.",
+	"ext-quicksurveys-external-survey-yes-button": "Verxi el cuestionario",
 	"ext-quicksurveys-external-survey-no-button": "No, gràsie"
 }
