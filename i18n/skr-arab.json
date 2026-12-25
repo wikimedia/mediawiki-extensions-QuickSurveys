@@ -1,10 +1,34 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"prefs-quicksurveyext": "QuickSurvey توسیع",
+	"ext-quicksurveys-pref-displayquicksurveys-label": "QuickSurveys ݙکھاؤ",
+	"ext-quicksurveys-pref-displayquicksurveys-help": "ایہہ فیچر وکیمیڈیا فاؤنڈیشن دے [https://www.mediawiki.org/wiki/Extension:QuickSurveys مختصر اختیاری سروے] ݙکھیسی، جیہڑے تہاݙے کھاتے نال منسلک نئیں ہن۔",
+	"ext-quicksurveys-pref-displayquicksurveys-option-enabled": "سارے سروے ݙکھاؤ",
+	"ext-quicksurveys-pref-displayquicksurveys-option-disabled": "سارے سروے لکاؤ",
+	"quicksurveys-desc": "ترتیب ݙتے سروے ݙکھیندا اے",
+	"ext-quicksurveys-example-internal-survey-question": "کیا متن وݙا ہووݨا چاہیدا اے؟",
+	"ext-quicksurveys-example-internal-survey-description": "ایہ مثال اندرونی سروے دی وضاحت اے",
+	"ext-quicksurveys-example-internal-survey-answer-positive": "ہا",
+	"ext-quicksurveys-example-internal-survey-answer-neutral": "پکا کائنی",
+	"ext-quicksurveys-example-internal-survey-answer-negative": "ناں",
 	"ext-quicksurveys-example-internal-survey-freeform-text-label": "ٻیا",
+	"ext-quicksurveys-example-external-survey-question": "ساکوں {{SITENAME}} بہتر بݨاوݨ وچ تہاڈی مدد لوڑیندی اے۔",
+	"ext-quicksurveys-example-external-survey-description": "ایں سروے دا جواب ݙے تے تساں ساکوں سمجھݨ وچ مدد کریسو جو {{SITENAME}} کوں تہاݙے کیتے بہتر تے ودھ مفید کیویں بݨایا ونڄے۔ شکریہ!",
+	"ext-quicksurveys-example-external-survey-privacy-policy": "سروے ExampleSurveyProvider فراہم کیتا ہے۔ [//example.org/privacy-policy رازداری پالیسی] ݙیکھو",
+	"ext-quicksurveys-survey-privacy-policy-default-text": "سارے جواب گمنام ہن۔ [//example.org/privacy-policy رازداری پالیسی] ݙیکھو۔",
+	"ext-quicksurveys-survey-change-preferences-disclaimer": "QuickSurveys آوݨ توں روکݨ کیتے، [[Special:Preferences#mw-prefsection-personal-quicksurveyext|اپݨیاں ترجیحات بدلو]]۔",
+	"ext-quicksurveys-survey-confirm-msg": "رائے واسطے شکریہ! اساں اینکوں {{SITENAME}} کوں ہور چنڳا بݨاوݨ واسطے ورتیندے پئے ہیں!",
+	"ext-quicksurveys-survey-positive": "ہا",
+	"ext-quicksurveys-survey-negative": "ناں",
+	"ext-quicksurveys-survey-neutral": "پکا کائنی",
 	"ext-quicksurveys-internal-freeform-survey-submit-button": "جمع کرواؤ",
-	"ext-quicksurveys-internal-freeform-survey-back-button": "پچھوں"
+	"ext-quicksurveys-internal-freeform-survey-back-button": "پچھوں",
+	"ext-quicksurveys-internal-freeform-survey-no-answer-alert": "مہربانی کر کے ہک جواب منتخب کرو یا آپݨا داخل کرو۔",
+	"ext-quicksurveys-external-survey-yes-button": "سروے ݙیکھو",
+	"ext-quicksurveys-external-survey-no-button": "ناں، شکریہ"
 }
